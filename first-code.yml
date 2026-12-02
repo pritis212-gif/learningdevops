@@ -1,8 +1,0 @@
----
- name: creating ec2
-  
- host: localhost 
- task:  
-  - name: lenux
-  - status: started 
-  - service: enabled
